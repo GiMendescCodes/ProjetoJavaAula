@@ -36,7 +36,7 @@ public class TriAtleta extends Pessoa implements Iciclista {// implements adicio
 		System.out.println("Estou pedalando..");
 	}
 
-	@Override
+	@Override //anotação - etique - indica que o metodo esta sendo sobreescrito um metodo existente
 	public String aquecer(){
 		return "Estou aquecendo...";
 	}
